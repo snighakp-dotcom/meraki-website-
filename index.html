@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meraki | Little Things, Big Love</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        ♡ Little gifts, lots of love — welcome to Meraki! ♡
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">meraki<span>.</span>
+            <small>made with love ♡</small>
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" id="open-cart">
+            ♡ Bag <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-image">
+                <img src="images/poster1.jpg" alt="Meraki gifts">
+            </div>
+
+            <div class="hero-content">
+                <span class="eyebrow">A LITTLE BOX OF HAPPINESS ♡</span>
+
+                <h1>Gifts that speak<br>
+                    <span>from the heart.</span>
+                </h1>
+
+                <p>
+                    Thoughtful little surprises, handmade with love
+                    and made to make someone smile.
+                </p>
+
+                <a href="#shop" class="primary-button">
+                    Explore our gifts ♡
+                </a>
+
+                <div class="hero-note">Handmade with love, just for you 🎀</div>
+            </div>
+        </section>
+
+        <!-- Category strip -->
+        <section class="category-strip">
+            <span>♡ Made with love</span>
+            <span>♡ Little moments</span>
+            <span>♡ Thoughtful gifting</span>
+        </section>
+
+        <!-- Shop -->
+        <section class="shop-section" id="shop">
+            <div class="section-heading">
+                <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+                <h2>Our lovely collection</h2>
+                <p>Find something special for someone special.</p>
+            </div>
+
+            <div class="product-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Lovely pick ♡</span>
+                        <img src="images/frame.jpg" alt="Photo Frame">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">MEMORIES</p>
+                        <h3>Photo Frames</h3>
+                        <div class="product-bottom">
+                            <span class="price">₹120</span>
+                            <button class="add-button"
+                                data-name="Photo Frames"
+                                data-price="120">
+                                Add to bag +
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Made with love</span>
+                        <img src="images/bouquet.jpg" alt="Bouquet">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">FLOWERS</p>
+                        <h3>Bouquets</h3>
+                        <div class="product-bottom">
+                            <span class="price">₹99</span>
+                            <button class="add-button"
+                                data-name="Bouquets"
+                                data-price="99">
+                                Add to bag +
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Special surprise</span>
+                        <img src="images/hamper.jpg" alt="Gift Hamper">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">SURPRISES</p>
+                        <h3>Gift Hampers</h3>
+                        <div class="product-bottom">
+                            <span class="price">₹500</span>
+                            <button class="add-button"
+                                data-name="Gift Hampers"
+                                data-price="500">
+                                Add to bag +
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="product-tag">Tiny treasures</span>
+                        <img src="images/polaroid.jpg" alt="Polaroids">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="product-category">LITTLE MEMORIES</p>
+                        <h3>Polaroids</h3>
+                        <div class="product-bottom">
+                            <span class="price">₹10</span>
+                            <button class="add-button"
+                                data-name="Polaroids"
+                                data-price="10">
+                                Add to bag +
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+<!-- CREATE YOUR OWN GIFT -->
+<section class="custom-gift-section" id="customise">
+
+    <span class="gift-icon">🎁</span>
+
+    <p>MADE JUST FOR YOU</p>
+    <h2>Create Your Own Gift</h2>
+    <p>Make your gift extra special with your own personal touch.</p>
+
+    <form class="custom-gift-form" id="custom-gift-form">
+
+        <label for="gift-name">Your Name</label>
+        <input type="text" id="gift-name" placeholder="Enter your name" required>
+
+        <label for="gift-type">Choose Your Gift</label>
+        <select id="gift-type" required>
+            <option value="">Select a gift</option>
+            <option>Photo Frame</option>
+            <option>Bouquet</option>
+            <option>Gift Hamper</option>
+            <option>Polaroids</option>
+            <option>Something Else</option>
+        </select>
+
+        <label for="recipient-name">Recipient's Name</label>
+        <input type="text" id="recipient-name" placeholder="Who is this gift for?">
+
+        <label for="gift-colour">Preferred Colour</label>
+        <select id="gift-colour">
+            <option value="">Choose a colour</option>
+            <option>Baby Pink</option>
+            <option>Red</option>
+            <option>White</option>
+            <option>Pastel</option>
+            <option>Other</option>
+        </select>
+
+        <label for="gift-message">Personal Message / Instructions</label>
+        <textarea id="gift-message" placeholder="Describe your dream gift..."></textarea>
+
+        <button type="submit">Customise My Gift ♡</button>
+
+    </form>
+</section>
+        <!-- Cute message -->
+        <section class="love-banner">
+            <div class="love-decoration">୨୧</div>
+            <p>A little gift can make a big difference.</p>
+            <h2>Make someone's day sweeter ♡</h2>
+        </section>
+
+        <!-- About -->
+        <section class="about-section" id="about">
+            <div class="about-image">
+                <img src="images/poster2.jpg" alt="About Meraki">
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">A LITTLE ABOUT US</span>
+                <h2>Made with love,<br><span>given with happiness.</span></h2>
+
+                <p>
+                    Meraki is all about thoughtful gifting and
+                    making little moments memorable. From cute
+                    bouquets to personalised keepsakes, every
+                    creation is made to bring a smile.
+                </p>
+
+                <p class="about-signature">With love, Meraki ♡</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section" id="contact">
+            <span class="eyebrow">LET'S MAKE SOMEONE SMILE</span>
+            <h2>Have something in mind?</h2>
+            <p>Let's find the perfect little gift together.</p>
+
+            <a href="https://www.instagram.com/mera.kki.in/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="primary-button">
+   <span>♡</span> Find us on Instagram
+</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="footer-logo">meraki.</a>
+        <p>Little things, big love. ♡</p>
+        <p class="copyright">© 2026 Meraki. Made with love.</p>
+    </footer>
+
+    <!-- Cart overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Side cart -->
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">YOUR LITTLE COLLECTION</span>
+                <h2>Your bag ♡</h2>
+            </div>
+            <button class="close-cart" id="close-cart" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p class="empty-cart">Your bag is waiting for some love ♡</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <strong id="cart-total">₹0</strong>
+            </div>
+
+            <button class="checkout-button" id="copy-order">
+                Copy my order ♡
+            </button>
+
+            <p class="cart-note">
+                Message us on Instagram to confirm your order.
+            </p>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
